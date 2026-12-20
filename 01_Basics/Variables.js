@@ -12,3 +12,5 @@ console.table([EmailId,accountPassword,accountCity])
 
 
 console.log("accountId:",accountId)
+
+
