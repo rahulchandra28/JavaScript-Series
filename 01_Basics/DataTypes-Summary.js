@@ -31,3 +31,31 @@ const myFunction = function(){
 
     
 }
+
+// -> -> -> -> ->Memory <- <- <- <- <-
+// Stack ( Primitive ), Heap ( Non-Primitive ).
+let a = "Princepal@gmail.com"
+
+let anotherName = a
+anotherName = "Rahulchandra263601gmail.com"
+
+console.log(a);
+console.log(anotherName);
+
+let user = {
+    email : "user@google.com",
+    upi : "user@ybl"
+}
+
+let userTwo = user
+
+userTwo.email = "Princepal@gmail.com"
+
+console.log(user.email);
+console.log(userTwo.email);
+
+
+
+
+
+
